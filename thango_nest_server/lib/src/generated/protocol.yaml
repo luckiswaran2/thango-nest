@@ -1,0 +1,82 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+canvas:
+  - startCanvasSession:
+  - getCanvasSnapshot:
+  - getCanvasAssignment:
+  - submitCanvasStroke:
+  - getCanvasStrokes:
+  - markSectionCompleted:
+  - revealCanvas:
+  - endCanvasSession:
+  - watchCanvas:
+concert:
+  - startConcert:
+  - getConcertSnapshot:
+  - changeConcertPattern:
+  - changeConcertColor:
+  - setConcertIntensity:
+  - scheduleConcertWave:
+  - pauseConcert:
+  - resumeConcert:
+  - endConcert:
+  - watchConcert:
+participant:
+  - getParticipants:
+  - updateParticipantPresence:
+  - leaveRoom:
+  - removeParticipant:
+quest:
+  - createQuest:
+  - startQuest:
+  - getQuestSnapshot:
+  - getMySecretClue:
+  - submitQuestGuess:
+  - getQuestStatus:
+  - revealQuestAnswer:
+  - endQuest:
+  - watchQuest:
+room:
+  - createRoom:
+  - joinRoom:
+  - getRoom:
+  - getRoomSnapshot:
+  - startRoom:
+  - setCurrentActivity:
+  - endRoom:
+  - watchRoom:
+spark:
+  - startSparkSession:
+  - getSparkSnapshot:
+  - requestSparkTransfer:
+  - acceptSparkTransfer:
+  - rejectSparkTransfer:
+  - getSparkHistory:
+  - endSparkSession:
+  - watchSpark:
+tug:
+  - startTugSession:
+  - getTugSnapshot:
+  - joinTugTeam:
+  - submitTugInput:
+  - getTugLeaderboard:
+  - pauseTugSession:
+  - resumeTugSession:
+  - resetTugSession:
+  - endTugSession:
+  - watchTug:
+greeting:
+  - hello:

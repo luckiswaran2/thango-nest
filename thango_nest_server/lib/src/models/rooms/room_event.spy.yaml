@@ -1,0 +1,10 @@
+class: RoomEvent
+fields:
+  eventType: String
+  roomId: int
+  version: int
+  timestamp: DateTime
+  participant: Participant?
+  removedParticipantId: int?
+  snapshot: RoomSnapshot?
+  message: String?

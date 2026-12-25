@@ -1,0 +1,13 @@
+class: CanvasStroke
+table: canvas_stroke
+fields:
+  sessionId: int, relation(parent=canvas_session, onDelete=Cascade)
+  participantId: int
+  sectionIndex: int
+  pointsJson: String
+  strokeColor: int
+  strokeWidth: double
+  createdAt: DateTime, default=now
+indexes:
+  canvas_stroke_session_idx:
+    fields: sessionId

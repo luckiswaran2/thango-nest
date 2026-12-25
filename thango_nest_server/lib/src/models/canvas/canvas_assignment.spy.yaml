@@ -1,0 +1,14 @@
+class: CanvasAssignment
+table: canvas_assignment
+fields:
+  sessionId: int, relation(parent=canvas_session, onDelete=Cascade)
+  participantId: int, unique(per=sessionId)
+  sectionIndex: int
+  sectionX: double
+  sectionY: double
+  sectionWidth: double
+  sectionHeight: double
+  isCompleted: bool, default=false
+indexes:
+  canvas_assignment_session_idx:
+    fields: sessionId

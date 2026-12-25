@@ -1,0 +1,8 @@
+enum: ActivityType
+values:
+  - none
+  - passTheSpark
+  - togetherDraw
+  - concertMode
+  - tugOfWar
+  - crowdQuest

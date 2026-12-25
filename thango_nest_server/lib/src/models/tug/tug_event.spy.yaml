@@ -1,0 +1,7 @@
+class: TugEvent
+fields:
+  eventType: String
+  sessionId: int
+  version: int
+  timestamp: DateTime
+  snapshot: TugSnapshot?

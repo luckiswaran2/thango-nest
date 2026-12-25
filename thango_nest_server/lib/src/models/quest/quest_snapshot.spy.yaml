@@ -1,0 +1,16 @@
+class: QuestSnapshot
+fields:
+  sessionId: int
+  roomId: int
+  status: ActivityStatus
+  mysteryTitle: String
+  mysteryDescription: String
+  participantCount: int
+  clueCount: int
+  guessesRemaining: int
+  isSolved: bool
+  winningParticipantId: int?
+  revealedAnswer: String?
+  guesses: List<QuestGuess>
+  revealedClues: List<QuestClue>
+  version: int

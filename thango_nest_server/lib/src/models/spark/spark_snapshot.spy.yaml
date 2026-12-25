@@ -1,0 +1,6 @@
+class: SparkSnapshot
+fields:
+  session: SparkSession
+  history: List<SparkTransfer>
+  pendingTransfer: SparkTransfer?
+  version: int

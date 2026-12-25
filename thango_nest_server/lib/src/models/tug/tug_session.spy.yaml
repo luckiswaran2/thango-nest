@@ -1,0 +1,17 @@
+class: TugSession
+table: tug_session
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  status: ActivityStatus, default=active
+  teamAScore: double, default=0.0
+  teamBScore: double, default=0.0
+  ropePosition: double, default=0.0
+  ropeVelocity: double, default=0.0
+  winningTeam: String?
+  version: int, default=1
+  startedAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+  endedAt: DateTime?
+indexes:
+  tug_session_room_idx:
+    fields: roomId

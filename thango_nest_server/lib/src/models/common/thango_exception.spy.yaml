@@ -1,0 +1,4 @@
+exception: ThangoException
+fields:
+  code: String
+  message: String

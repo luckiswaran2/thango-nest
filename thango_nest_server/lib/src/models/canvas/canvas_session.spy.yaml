@@ -1,0 +1,17 @@
+class: CanvasSession
+table: canvas_session
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  status: ActivityStatus, default=active
+  promptTitle: String, default='Shared Masterpiece'
+  canvasWidth: double, default=1000.0
+  canvasHeight: double, default=1000.0
+  gridCols: int, default=2
+  gridRows: int, default=2
+  revealEnabled: bool, default=false
+  version: int, default=1
+  startedAt: DateTime, default=now
+  endedAt: DateTime?
+indexes:
+  canvas_session_room_idx:
+    fields: roomId

@@ -1,0 +1,11 @@
+class: TugInput
+table: tug_input
+fields:
+  sessionId: int, relation(parent=tug_session, onDelete=Cascade)
+  participantId: int
+  team: String
+  inputStrength: double
+  createdAt: DateTime, default=now
+indexes:
+  tug_input_session_idx:
+    fields: sessionId

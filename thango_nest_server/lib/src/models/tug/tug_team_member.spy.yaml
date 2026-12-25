@@ -1,0 +1,11 @@
+class: TugTeamMember
+table: tug_team_member
+fields:
+  sessionId: int, relation(parent=tug_session, onDelete=Cascade)
+  participantId: int, unique(per=sessionId)
+  team: String
+  totalPulls: int, default=0
+  lastInputAt: DateTime?
+indexes:
+  tug_team_member_session_idx:
+    fields: sessionId

@@ -1,0 +1,8 @@
+class: RoomSnapshot
+fields:
+  room: Room
+  participants: List<Participant>
+  participantCount: int
+  version: int
+  activitySnapshotJson: String?
+  updatedAt: DateTime

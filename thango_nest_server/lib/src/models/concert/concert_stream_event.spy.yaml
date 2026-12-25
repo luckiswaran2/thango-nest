@@ -1,0 +1,8 @@
+class: ConcertStreamEvent
+fields:
+  eventType: String
+  sessionId: int
+  version: int
+  serverNow: DateTime
+  snapshot: ConcertSnapshot?
+  event: ConcertEvent?

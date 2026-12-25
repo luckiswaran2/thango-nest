@@ -1,0 +1,7 @@
+enum: ActivityStatus
+values:
+  - waiting
+  - active
+  - paused
+  - revealed
+  - ended

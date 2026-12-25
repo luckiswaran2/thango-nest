@@ -1,0 +1,5 @@
+class: RoomJoinResult
+fields:
+  sessionToken: String
+  participant: Participant
+  snapshot: RoomSnapshot

@@ -1,0 +1,11 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.12.2'
+
+workspace:
+  - thango_nest_client
+  - thango_nest_server
+  - thango_nest_flutter
+

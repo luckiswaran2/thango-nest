@@ -1,0 +1,13 @@
+class: SparkTransfer
+table: spark_transfer
+fields:
+  sessionId: int, relation(parent=spark_session, onDelete=Cascade)
+  fromParticipantId: int
+  toParticipantId: int
+  transferStatus: String, default='pending'
+  edgeDirection: String, default='right'
+  createdAt: DateTime, default=now
+  resolvedAt: DateTime?
+indexes:
+  spark_transfer_session_idx:
+    fields: sessionId

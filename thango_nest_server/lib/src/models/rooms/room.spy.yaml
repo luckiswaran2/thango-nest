@@ -1,0 +1,15 @@
+class: Room
+table: room
+fields:
+  roomCode: String, unique
+  roomName: String
+  hostParticipantId: int?
+  status: RoomStatus, default=waiting
+  currentActivity: ActivityType, default=none
+  version: int, default=1
+  createdAt: DateTime, default=now
+  startedAt: DateTime?
+  endedAt: DateTime?
+indexes:
+  room_status_idx:
+    fields: status

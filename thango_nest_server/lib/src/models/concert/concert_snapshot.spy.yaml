@@ -1,0 +1,6 @@
+class: ConcertSnapshot
+fields:
+  session: ConcertSession
+  serverNow: DateTime
+  recentEvents: List<ConcertEvent>
+  version: int

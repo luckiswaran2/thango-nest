@@ -1,0 +1,6 @@
+class: CanvasSnapshot
+fields:
+  session: CanvasSession
+  assignments: List<CanvasAssignment>
+  strokes: List<CanvasStroke>
+  version: int

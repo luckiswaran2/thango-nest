@@ -1,0 +1,11 @@
+class: QuestGuess
+table: quest_guess
+fields:
+  sessionId: int, relation(parent=quest_session, onDelete=Cascade)
+  participantId: int
+  submittedAnswer: String
+  isCorrect: bool
+  submittedAt: DateTime, default=now
+indexes:
+  quest_guess_session_idx:
+    fields: sessionId

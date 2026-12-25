@@ -1,0 +1,18 @@
+class: QuestSession
+table: quest_session
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  status: ActivityStatus, default=waiting
+  mysteryTitle: String
+  mysteryDescription: String
+  answerHash: String?, scope=serverOnly
+  answerReveal: String?, scope=serverOnly
+  guessesRemaining: int, default=5
+  isSolved: bool, default=false
+  winningParticipantId: int?
+  version: int, default=1
+  startedAt: DateTime, default=now
+  endedAt: DateTime?
+indexes:
+  quest_session_room_idx:
+    fields: roomId

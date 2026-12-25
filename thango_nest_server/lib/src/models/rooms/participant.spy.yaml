@@ -1,0 +1,14 @@
+class: Participant
+table: participant
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  nickname: String
+  role: ParticipantRole
+  sessionTokenHash: String?, scope=serverOnly, unique
+  isConnected: bool, default=true
+  isRemoved: bool, default=false
+  joinedAt: DateTime, default=now
+  lastSeenAt: DateTime, default=now
+indexes:
+  participant_room_idx:
+    fields: roomId

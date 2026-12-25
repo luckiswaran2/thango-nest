@@ -1,0 +1,11 @@
+class: QuestClue
+table: quest_clue
+fields:
+  sessionId: int, relation(parent=quest_session, onDelete=Cascade)
+  assignedParticipantId: int?
+  clueContent: String
+  clueOrder: int
+  isRevealed: bool, default=false
+indexes:
+  quest_clue_session_idx:
+    fields: sessionId

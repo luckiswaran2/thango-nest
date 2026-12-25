@@ -1,0 +1,5 @@
+class: TugSnapshot
+fields:
+  session: TugSession
+  members: List<TugTeamMember>
+  version: int

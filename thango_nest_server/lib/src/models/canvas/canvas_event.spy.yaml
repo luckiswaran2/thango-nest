@@ -1,0 +1,9 @@
+class: CanvasEvent
+fields:
+  eventType: String
+  sessionId: int
+  version: int
+  timestamp: DateTime
+  stroke: CanvasStroke?
+  assignment: CanvasAssignment?
+  snapshot: CanvasSnapshot?

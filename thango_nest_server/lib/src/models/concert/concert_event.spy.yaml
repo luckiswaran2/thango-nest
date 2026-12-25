@@ -1,0 +1,11 @@
+class: ConcertEvent
+table: concert_event
+fields:
+  sessionId: int, relation(parent=concert_session, onDelete=Cascade)
+  eventType: String
+  eventPayload: String
+  scheduledAt: DateTime
+  createdAt: DateTime, default=now
+indexes:
+  concert_event_session_idx:
+    fields: sessionId

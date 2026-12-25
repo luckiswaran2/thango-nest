@@ -1,0 +1,8 @@
+class: QuestEvent
+fields:
+  eventType: String
+  sessionId: int
+  version: int
+  timestamp: DateTime
+  snapshot: QuestSnapshot?
+  guess: QuestGuess?
